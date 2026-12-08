@@ -1,0 +1,83 @@
+---
+pagetitle: "News | Mack White"
+page-layout: custom
+toc: false
+section-divs: false
+---
+
+```{=html}
+<script>document.body.classList.add('mw-npage');</script>
+
+<!-- ============ NEWS ============
+     Newest first. To add an item, copy one <article class="nw-item"> block,
+     put it at the top, and update the photo, date, tag, text, links and credit.
+     Images live in images/web/news/ (full size + a -sm version for the home page).
+-->
+<section class="nw-wrap" aria-labelledby="news-h">
+  <h1 id="news-h" class="mw-h2">News</h1>
+  <p class="nw-sub">Papers, funding, talks, and other happenings from the lab and the field.</p>
+
+  <article class="nw-item" id="science-n-suds-2026">
+    <figure class="nw-photo">
+      <img src="images/web/news/science-n-suds-talk.jpg" alt="Mack in an orange beanie speaking into a microphone under a projected slide about animal pee and nutrient cycles, in a brewery" loading="lazy">
+      <figcaption>Photo: Sydney Miles</figcaption>
+    </figure>
+    <div class="nw-body">
+      <p class="nw-meta"><time datetime="2026-12-03">Dec 3, 2026</time><span class="nw-tag">Talk</span></p>
+      <h2>Breaking the seal at Science N Suds</h2>
+      <p>I gave a talk at Parsons North Brewing Co. in Columbus for Science N Suds, run with The Ohio State University. The title was <em>“Breaking the seal: How animal pee keeps ecosystems running.”</em> The crowd was great and the beer was even better. Shoutout to Joe Roman, whose book <em>Eat, Poop, Die</em> made it onto a slide.</p>
+    </div>
+  </article>
+
+  <article class="nw-item" id="pnas-commentary-2026">
+    <figure class="nw-photo nw-photo-fig">
+      <img src="images/web/news/subalusky-commentary-fig1.png" alt="Illustration comparing a diverse coral reef fish community with a stable nitrogen supply to a less diverse seagrass community with a less stable supply" loading="lazy">
+      <figcaption>Illustration: Katie Kirkpatrick, from Subalusky (2026) <i>PNAS</i>, <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></figcaption>
+    </figure>
+    <div class="nw-body">
+      <p class="nw-meta"><time datetime="2026-10-19">Oct 19, 2026</time><span class="nw-tag">Commentary</span></p>
+      <h2>PNAS commentary on our fish excretion paper</h2>
+      <p>Amanda Subalusky (University of Florida) wrote a PNAS commentary on our paper, <em>“Biodiversity supports coastal nutrient cycling with a stable source of fish excretion.”</em> She explains why it matters if animal nutrient recycling becomes less stable, calling it “one more way in which ecosystems can slowly unravel.”</p>
+      <p class="nw-links"><a href="https://www.pnas.org/doi/full/10.1073/pnas.2630042123">Read the commentary</a><a href="https://doi.org/10.1073/pnas.2532469123">Our paper</a></p>
+    </div>
+  </article>
+
+  <article class="nw-item" id="paddlefish-zoo-2026">
+    <figure class="nw-photo">
+      <img src="images/web/news/paddlefish-zoo.jpg" alt="Mack leaning over the side of a boat releasing a paddlefish into a muddy river" loading="lazy">
+      <figcaption>Photo: James Dowling</figcaption>
+    </figure>
+    <div class="nw-body">
+      <p class="nw-meta"><time datetime="2026-10-01">Oct 1, 2026</time><span class="nw-tag">Funding</span></p>
+      <h2>Columbus Zoo funds paddlefish tracking</h2>
+      <p>The Columbus Zoo and Aquarium is funding our work to put GPS and CART tags on paddlefish. PhD student James Dowling is leading the project in the <a href="https://u.osu.edu/pennocklab/">Pennock Lab</a> at Ohio State.</p>
+    </div>
+  </article>
+
+  <article class="nw-item" id="pnas-2026">
+    <figure class="nw-photo">
+      <img src="images/web/news/cnd-working-group.jpg" alt="A working group of about a dozen researchers around a conference table giving thumbs up" loading="lazy">
+      <figcaption>Photo: Jennifer Rehage</figcaption>
+    </figure>
+    <div class="nw-body">
+      <p class="nw-meta"><time datetime="2026-09-08">Sep 8, 2026</time><span class="nw-tag">Paper</span></p>
+      <h2>New paper in <i>PNAS</i></h2>
+      <p>Our paper on the stability of fish-driven nutrient cycling is out in <em>PNAS</em>. We used about 25 years of data from 146 time series and six long-term monitoring programs, covering coral reefs, mangroves, seagrass beds and kelp forests. Across ecosystems, richer fish communities supplied nitrogen more steadily. Within ecosystems, the biggest factor was whether species’ populations rose and fell at different times (species asynchrony). Thanks to the whole working group!</p>
+      <p class="nw-links"><a href="https://doi.org/10.1073/pnas.2532469123">Read the paper</a></p>
+    </div>
+  </article>
+
+  <article class="nw-item" id="rsos-2026">
+    <figure class="nw-photo">
+      <img src="images/web/news/snook-tagging-rsos.jpg" alt="Two researchers on a boat in a mangrove creek working on a Common Snook in an orange tagging tub" loading="lazy">
+      <figcaption>Photo: Victoria Goldner</figcaption>
+    </figure>
+    <div class="nw-body">
+      <p class="nw-meta"><time datetime="2026-08">Aug 2026</time><span class="nw-tag">Paper</span></p>
+      <h2>Snook activity in <i>Royal Society Open Science</i></h2>
+      <p>We used acoustic accelerometers to track Common Snook in the Everglades. Their activity peaks at dawn and dusk, but body size and temperature change that pattern. Larger fish were more active during the day, and fish moved their activity to day or night when temperatures were extreme.</p>
+      <p class="nw-links"><a href="https://doi.org/10.1098/rsos.260735">Read the paper</a></p>
+    </div>
+  </article>
+</section>
+```
