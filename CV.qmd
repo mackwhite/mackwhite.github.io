@@ -3,7 +3,7 @@ title: "CV"
 editor: visual
 ---
 
-##### *last updated November 2026 - email mackwhiteecology\@gmail.com for updated/detailed copy*
+##### *last updated December 2026 - email mackwhiteecology\@gmail.com for updated/detailed copy*
 
 |                       |                           |                             |
 |:---------------------:|:-------------------------:|:---------------------------:|
@@ -50,10 +50,10 @@ editor: visual
 
 |  |
 |----|
-| +Holupka, Sophia, **`Mack White`**, Benjamin J. Marcek, and Casey A. Pennock. **In review**. Invasive Silver Carp exhibit spatial and temporal variation in residency across the Ohio River and its major tributaries. *North American Journal of Fisheries Management*. |
+| **`*White, Mack`**, Chloe E. Lyles, Lindsey A. Bruckerhoff, Charles Yackulic, Phaedra Budy, and Casey A. Pennock. **In revision**. Flow reductions shape aquatic insect communities in dryland river systems. *Ecohydrology*. |
 | +Porter, Michaela, Michael S. Partlow, Casey A. Pennock, and **`*Mack White`**. **In review**. A collapsing native fish assemblage in a dryland river coincides with flow declines and abundant nonnative species. *Transactions of the American Fisheries Society*. |
-| **`*White, Mack`**, Chloe E. Lyles, Lindsey A. Bruckerhoff, Charles Yackulic, Phaedra Budy, and Casey A. Pennock. **In review**. Flow reductions shape aquatic insect communities in dryland river systems. *Ecohydrology*. |
-| James, W. Ryan, **`Mack White`**, Herbert Leavitt, Jonathan R. Rodemann, Gina A. Badlowski, and… (13 additional authors). **In review**. Seasonality in species trophic niche width and position alters community niche packing. *Ecology*. |
+| +Holupka, Sophia, **`Mack White`**, Benjamin J. Marcek, and Casey A. Pennock. **In review**. Invasive Silver Carp exhibit spatial and temporal variation in residency across the Ohio River and its major tributaries. *North American Journal of Fisheries Management*. |
+| James, W. Ryan, **`Mack White`**, Herbert Leavitt, Jonathan R. Rodemann, Gina A. Badlowski, and… (13 additional authors). **In review**. Seasonality in species trophic niche width and position alters community niche packing. *Oikos*. |
 
 ##### [In prep (draft available)]{.underline}
 
@@ -154,6 +154,8 @@ editor: visual
 
 |  |  |
 |----|---:|
+| From stream to sea: How animals keep ecosystems running; *Shepherd University – invited seminar* | 2026 |
+| From stream to sea: How animals keep ecosystems running; *Kenyon College – invited seminar* | 2026 |
 | Why Y? Evaluating Genetic Biocontrol for Invasive Channel Catfish Management in the San Juan River Basin; *American Fisheries Society national meeting – oral presentation* | 2026 |
 | Flux by fin: The ecological causes and consequences of animal movement; *The Ohio State University – invited seminar* | 2026 |
 | Flux by fin: The ecological causes and consequences of animal movement; *Oak Ridge National Laboratory – invited seminar* | 2026 |

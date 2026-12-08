@@ -22,6 +22,8 @@ website:
       #   href: Teaching.qmd
       # - text: "The Confluence"
       #   href: Blog.qmd
+      - text: "News"
+        href: News.qmd
       - text: "CV"
         href: CV.qmd
     right: 
